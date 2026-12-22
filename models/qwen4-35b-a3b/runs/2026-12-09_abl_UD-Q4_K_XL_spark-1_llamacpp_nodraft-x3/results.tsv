@@ -1,0 +1,7 @@
+suite	N	metric	score	stderr	ci95_lo	ci95_hi	wall_s	wall_hms	avg_tok_per_item	notes
+aime25	30	exact_match,none	0.8667	0.0631	0.7429	0.9904	2641	0:44:01	NA	think=on maxtok=36864 rc=0
+gpqa_diamond	198	exact_match,flexible-extract	0.8384	0.0262	0.7870	0.8898	9761	2:42:41	NA	think=on maxtok=24576 rc=0
+math500	150	math_verify,none	0.9800	0.0115	0.9575	1.0025	1411	0:23:31	NA	think=on maxtok=24576 rc=0
+aime25_r2	30	exact_match,none	0.8333	0.0692	0.6977	0.9690	2472	0:41:12	NA	think=on maxtok=36864 rc=0
+aime25_r3	30	exact_match,none	0.8333	0.0692	0.6977	0.9690	2222	0:37:02	NA	think=on maxtok=36864 rc=0
+aime25_r4	30	exact_match,none	0.8667	0.0631	0.7429	0.9904	2185	0:36:25	NA	think=on maxtok=36864 rc=0

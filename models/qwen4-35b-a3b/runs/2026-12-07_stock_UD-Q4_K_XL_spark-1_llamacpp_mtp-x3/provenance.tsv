@@ -1,0 +1,32 @@
+field	value
+run_id	2026-12-07_stock_UD-Q4_K_XL_spark-1_llamacpp_mtp-x3
+model	qwen4-35b-a3b
+model_file	/STORAGE/models/dl-unsloth-Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf
+variant	stock
+quant	UD-Q4_K_XL
+machine	Spark-1
+engine	llama.cpp
+engine_build	version: 1.1.1-dev (build 13043, commit 6606b17dd)
+mode	mtp-x3
+original_set_name	q4b_llama_mtp_x3
+validity	valid
+completion	SET_DONE present
+suites_in_results_tsv	6
+metric	aime25=exact_match,none; gpqa_diamond=exact_match,flexible-extract; math500=math_verify,none; aime25_r2=exact_match,none; aime25_r3=exact_match,none; aime25_r4=exact_match,none
+source_host	spark-1
+source_path	/STORAGE/bench/engine-eval/q4b_llama_mtp_x3
+copied_utc	2026-12-19T16:31Z
+date_basis	date in run_id = date of the earliest file modification time in the set folder, Spark-1 local time (EST, UTC-5), the same clock as the result file name timestamps
+earliest_file_utc	2026-12-07T21:22:45Z
+latest_file_utc	2026-12-08T01:44:15Z
+set_start_utc	2026-12-07T21:23:07Z
+orchestrator_log	orchestrator-logs/spark-1/orchestrate7b.log
+orchestrator_header	[2026-12-07T05:02:34Z] ===== ORCHESTRATOR v7b, latest engines 2026-12-07 (Qwen4-35B-A3B llama.cpp sets: q4b_llama q4b_llama_x3 q4b_llama_mtp q4b_llama_mtp_x3) =====
+server_settings	[2026-12-07T21:22:55Z] serve q4b_llama_mtp_x3: spec draft-mtp version: 1.1.1-dev (build 13043, commit 6606b17dd) Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf ctx 163840 parallel 4 (mem used 5G) || [2026-12-07T21:23:07Z] serve q4b_llama_mtp_x3: ready, mem used 46G
+verify_line	[2026-12-07T21:23:07Z] VERIFY q4b_llama_mtp_x3: OK (spec draft-mtp, all layers on GPU, CPU weights 10986.6 MiB, n_ctx per slot 40960, thinking off/on probes OK)
+request_settings	per suite, see results.tsv notes column and progress.log (think on/off, max tokens, concurrency)
+flags	none other than score and TRUNC lines
+truncation	6 suite(s) with truncated requests in the harness TRUNC flags; highest 10.1% (gpqa_diamond)
+included	top level: results.tsv, progress.log, suite_windows.tsv, SET_DONE, verify.json, timing_*.jsonl where present; suites/<suite>/results_*.json = per-suite aggregate result JSON
+omitted	raw-full (per-item samples and replies, generated code, server and proxy logs)
+scrubbed	0 replacements in this run folder: 0 keys or tokens replaced with <key>, 0 internal addresses replaced with <ip>

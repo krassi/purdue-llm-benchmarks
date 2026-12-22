@@ -1,0 +1,12 @@
+[17:12:20] START aime25 (task=aime25 limit=none maxtok=36864 think=on nc=4)
+[17:38:14] DONE  aime25 rc=0 score=0.8666666666666667 N=30 wall=1554s
+[17:38:14] START gpqa_diamond (task=gpqa_diamond_mirror limit=none maxtok=24576 think=on nc=4)
+[19:35:58] DONE  gpqa_diamond rc=0 score=0.8383838383838383 N=198 wall=7064s
+[19:35:58] START math500 (task=minerva_math500 limit=none maxtok=24576 think=on nc=4)
+[19:51:36] DONE  math500 rc=0 score=0.96 N=150 wall=938s
+[19:51:36] START aime25_r2 (task=aime25 limit=none maxtok=36864 think=on nc=4)
+[20:14:15] DONE  aime25_r2 rc=0 score=0.9333333333333333 N=30 wall=1359s
+[20:14:15] START aime25_r3 (task=aime25 limit=none maxtok=36864 think=on nc=4)
+[20:41:35] DONE  aime25_r3 rc=0 score=0.8333333333333334 N=30 wall=1640s
+[20:41:35] START aime25_r4 (task=aime25 limit=none maxtok=36864 think=on nc=4)
+[21:08:52] DONE  aime25_r4 rc=0 score=0.8666666666666667 N=30 wall=1637s

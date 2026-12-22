@@ -1,0 +1,20 @@
+[11:34:54] START humaneval (evalplus humaneval maxtok=4096)
+[11:47:37] DONE  humaneval rc=0 pass@1(plus)=0.896 N=164 wall=763s
+[11:47:37] START gsm8k500 (task=gsm8k limit=500 maxtok=1024 think=off nc=4)
+[12:00:34] DONE  gsm8k500 rc=0 score=0.922 N=500 wall=777s
+[12:00:34] START mbpp (evalplus mbpp maxtok=4096)
+[12:32:35] DONE  mbpp rc=0 pass@1(plus)=0.775 N=378 wall=1921s
+[12:32:35] START ifeval (task=ifeval limit=none maxtok=2048 think=off nc=4)
+[13:06:01] DONE  ifeval rc=0 score=0.7911275415896488 N=541 wall=2006s
+[13:06:01] START bbh40 (task=bbh_cot_zeroshot limit=40 maxtok=2048 think=off nc=4)
+[13:42:26] DONE  bbh40 rc=0 score=0.875 N=1080 wall=2185s
+[13:42:27] START mmlu_pro1000 (task=mmlu_pro_s1000 limit=none maxtok=2048 think=off nc=4)
+[14:43:39] DONE  mmlu_pro1000 rc=0 score=0.818 N=1000 wall=3672s
+[14:43:40] START aime25 (task=aime25 limit=none maxtok=12288 think=on nc=4)
+[15:02:02] DONE  aime25 rc=0 score=0.7 N=30 wall=1102s
+[15:02:02] START gpqa_diamond (task=gpqa_diamond_mirror limit=none maxtok=8192 think=on nc=4)
+[16:11:09] DONE  gpqa_diamond rc=0 score=0.7929292929292929 N=198 wall=4147s
+[16:11:10] START math500 (task=minerva_math500 limit=none maxtok=8192 think=on nc=4)
+[16:27:50] DONE  math500 rc=0 score=0.98 N=150 wall=1000s
+[16:27:50] START math500_thinkoff (task=minerva_math500 limit=60 maxtok=8192 think=off nc=4)
+[16:31:17] DONE  math500_thinkoff rc=0 score=0.7333333333333333 N=60 wall=207s

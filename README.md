@@ -49,6 +49,12 @@ A suffix beginning with `INVALID` marks a run whose results must not be used. Su
 | `qwen3.8-flash-next` | `2026-12-19_abl_UD-Q4_K_XL_spark-cluster_llamacpp_nodraft-math500-nostop` | Valid; MATH-500 only, rerun with the task stop string removed, two Sparks |
 | `qwen3.8-flash-next` | `2026-12-19_abl_UD-Q4_K_XL_spark-1_llamacpp_nodraft-math500-nostop` | Valid; MATH-500 only, same rerun on one Spark |
 
+### Qwen4-35B-A3B on llama.cpp
+
+`models/qwen4-35b-a3b/runs/` holds 12 valid llama.cpp runs from December 2026, all on `spark-1` (one DGX Spark) with the `UD-Q4_K_XL` quant, in stock and abliterated variants. The modes are `nodraft`, `mtp`, `nodraft-x3` and `mtp-x3`. Runs whose mode ends in `-x3` repeat the three thinking-on suites (AIME-25, GPQA-Diamond, MATH-500) at three times the token budget; the other runs cover all nine suites.
+
+`mtp` means the model's multi-token prediction draft layer was used for speculative decoding. Some run identifiers occur on two dates; each is a separate run. These folders also hold `verify.json`, the load check recorded at server start.
+
 ## Reading a run
 
 Start with `provenance.tsv`, then read `results.tsv`.

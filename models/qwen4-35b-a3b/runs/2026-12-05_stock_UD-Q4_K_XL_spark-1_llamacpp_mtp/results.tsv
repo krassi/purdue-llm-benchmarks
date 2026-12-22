@@ -1,0 +1,11 @@
+suite	N	metric	score	stderr	ci95_lo	ci95_hi	wall_s	wall_hms	avg_tok_per_item	notes
+humaneval	164	pass@1_plus	0.8960	0.0238	0.8494	0.9426	763	0:12:43	NA	evalplus maxtok=4096 rc=0
+gsm8k500	500	exact_match,flexible-extract	0.9220	0.0120	0.8985	0.9455	777	0:12:57	NA	think=off maxtok=1024 rc=0
+mbpp	378	pass@1_plus	0.7750	0.0215	0.7329	0.8171	1921	0:32:01	NA	evalplus maxtok=4096 rc=0
+ifeval	541	prompt_level_strict_acc,none	0.7911	0.0175	0.7568	0.8254	2006	0:33:26	NA	think=off maxtok=2048 rc=0
+bbh40	1080	exact_match,flexible-extract	0.8750	0.0086	0.8581	0.8919	2185	0:36:25	NA	think=off maxtok=2048 rc=0
+mmlu_pro1000	1000	exact_match,flexible-extract	0.8180	0.0122	0.7941	0.8419	3672	1:01:12	NA	think=off maxtok=2048 rc=0
+aime25	30	exact_match,none	0.7000	0.0851	0.5332	0.8668	1102	0:18:22	NA	think=on maxtok=12288 rc=0
+gpqa_diamond	198	exact_match,flexible-extract	0.7929	0.0289	0.7363	0.8495	4147	1:09:07	NA	think=on maxtok=8192 rc=0
+math500	150	math_verify,none	0.9800	0.0115	0.9575	1.0025	1000	0:16:40	NA	think=on maxtok=8192 rc=0
+math500_thinkoff	60	math_verify,none	0.7333	0.0576	0.6205	0.8462	207	0:03:27	NA	think=off maxtok=8192 rc=0

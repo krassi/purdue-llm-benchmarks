@@ -1,0 +1,32 @@
+field	value
+run_id	2026-12-08_abl_UD-Q4_K_XL_spark-1_llamacpp_nodraft
+model	qwen4-35b-a3b
+model_file	/STORAGE/models/dl-SC117-Qwen4-35B-A3B-abliterated-UD-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-abliterated-UD-Q4_K_XL-00001-of-00002.gguf
+variant	abliterated
+quant	UD-Q4_K_XL
+machine	Spark-1
+engine	llama.cpp
+engine_build	version: 1.1.1-dev (build 13043, commit 6606b17dd)
+mode	nodraft
+original_set_name	q4abl_llama
+validity	valid
+completion	SET_DONE present
+suites_in_results_tsv	10
+metric	humaneval=pass@1_plus; gsm8k500=exact_match,flexible-extract; mbpp=pass@1_plus; ifeval=prompt_level_strict_acc,none; bbh40=exact_match,flexible-extract; mmlu_pro1000=exact_match,flexible-extract; aime25=exact_match,none; gpqa_diamond=exact_match,flexible-extract; math500=math_verify,none; math500_thinkoff=math_verify,none
+source_host	spark-1
+source_path	/STORAGE/bench/engine-eval/q4abl_llama
+copied_utc	2026-12-19T16:31Z
+date_basis	date in run_id = date of the earliest file modification time in the set folder, Spark-1 local time (EST, UTC-5), the same clock as the result file name timestamps
+earliest_file_utc	2026-12-09T01:15:50Z
+latest_file_utc	2026-12-09T07:11:51Z
+set_start_utc	2026-12-09T01:16:34Z
+orchestrator_log	orchestrator-logs/spark-1/orchestrate7c.log
+orchestrator_header	[2026-12-09T01:15:49Z] ===== ORCHESTRATOR v7c, abliterated SC117 UD-Q4_K_XL, build 13043 (llama.cpp sets: q4abl_llama q4abl_llama_x3 q4abl_llama_mtp q4abl_llama_mtp_x3) =====
+server_settings	[2026-12-09T01:16:00Z] serve q4abl_llama: spec none version: 1.1.1-dev (build 13043, commit 6606b17dd) Qwen4-35B-A3B-abliterated-UD-Q4_K_XL-00001-of-00002.gguf ctx 163840 parallel 4 (mem used 5G) || [2026-12-09T01:16:34Z] serve q4abl_llama: ready, mem used 44G
+verify_line	[2026-12-09T01:16:34Z] VERIFY q4abl_llama: OK (spec none, all layers on GPU, CPU weights 10986.6 MiB, n_ctx per slot 40960, thinking off/on probes OK)
+request_settings	per suite, see results.tsv notes column and progress.log (think on/off, max tokens, concurrency)
+flags	none other than score and TRUNC lines
+truncation	7 suite(s) with truncated requests in the harness TRUNC flags; highest 26.7% (aime25)
+included	top level: results.tsv, progress.log, suite_windows.tsv, SET_DONE, verify.json, timing_*.jsonl where present; suites/<suite>/results_*.json = per-suite aggregate result JSON
+omitted	raw-full (per-item samples and replies, generated code, server and proxy logs)
+scrubbed	0 replacements in this run folder: 0 keys or tokens replaced with <key>, 0 internal addresses replaced with <ip>
