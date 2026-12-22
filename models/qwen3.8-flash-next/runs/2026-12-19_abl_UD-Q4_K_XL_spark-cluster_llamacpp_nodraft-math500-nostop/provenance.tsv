@@ -1,0 +1,20 @@
+field	value
+run_id	2026-12-19_abl_UD-Q4_K_XL_spark-cluster_llamacpp_nodraft-math500-nostop
+model	qwen3.8-flash-next
+model_file	Qwen3.8-Flash-Next-UD-Q4_K_XL-00001-of-00004.gguf (4 shards, folder Huihui-Qwen3.8-Flash-Next-abliterated-GGUF)
+variant	abliterated (huihui)
+quant	UD-Q4_K_XL
+machine	two-Spark cluster (tensor split -ts 0.25,0.75 over the RPC link)
+engine	llama.cpp build 11524
+mode	no drafting; MATH-500 only (150 items), thinking on, task stop string "Problem:" removed
+server_settings	2 slots; total context 65,536 (32,768 per request); cache type q8_0; flash attention on (the settings of the 235B run)
+request_settings	max_tokens 8,192; temperature 0.6; top_p 0.95; top_k 20; seed 1234; concurrency 4; timeout 5,400 s; 3 retries
+validity	valid
+note	Rerun of MATH-500 after the stop-string artifact was diagnosed: the proxy dropped the task stop string "Problem:" from every request. math_verify is the metric; exact_match is not informative. Wrong items (doc_id): 137, 142, 147. Replies that reached the token budget: 6. Replies shorter than 400 characters: 10, all correct. Generated tokens: 195579.
+source_host	spark-1
+source_path	/STORAGE/bench/math500-nostop-2node-20261219
+copied_utc	2026-12-22T12:00Z
+date_basis	date in run_id = date of the earliest result file of the run (file name timestamp, machine local time)
+included	results.tsv, suite_windows.tsv, per-request timing log for the 150 scored requests (no text), aggregate result JSON
+omitted	per-item samples and replies, server and proxy logs, smoke runs, the first attempt stopped by the guard (one-node run)
+scrubbed	0 internal addresses or keys replaced with <ip> or <key>

@@ -17,6 +17,8 @@ models/
         suites/
           <suite>/
             results_<timestamp>.json   aggregate result file written by the evaluation harness
+        suite_windows.tsv  start and end time of each suite (some runs)
+        timing_<port>.jsonl  per-request timings without any text (some runs)
         needle-probe/
           summary.json     long-context retrieval probe: context size, trials, accuracy, wall time
 ```
@@ -44,6 +46,8 @@ A suffix beginning with `INVALID` marks a run whose results must not be used. Su
 |---|---|---|
 | `qwen3-235b-a22b` | `2026-11-04_abl_Q4_K_M_spark-cluster_llamacpp_nodraft` | Valid |
 | `qwen3.8-flash-next` | `2026-11-09_abl_UD-Q4_K_XL_spark-cluster_llamacpp_nodraft` | Valid |
+| `qwen3.8-flash-next` | `2026-12-19_abl_UD-Q4_K_XL_spark-cluster_llamacpp_nodraft-math500-nostop` | Valid; MATH-500 only, rerun with the task stop string removed, two Sparks |
+| `qwen3.8-flash-next` | `2026-12-19_abl_UD-Q4_K_XL_spark-1_llamacpp_nodraft-math500-nostop` | Valid; MATH-500 only, same rerun on one Spark |
 
 ## Reading a run
 
@@ -87,7 +91,7 @@ HumanEval+ and MBPP+ are scored by a separate tool and have a row in `results.ts
 
 ## Caveats
 
-- **MATH-500.** The thinking-on MATH-500 score of the 2026-11-09 Qwen3.8-Flash-Next run is a harness artifact (a task stop string cut the reasoning text short) and is not a valid capability figure. The `note` field of that run explains the substitute rows.
+- **MATH-500.** The thinking-on MATH-500 score of the 2026-11-09 Qwen3.8-Flash-Next run is a harness artifact (a task stop string cut the reasoning text short) and is not a valid capability figure. The `note` field of that run explains the substitute rows. The two `math500-nostop` runs of 2026-12-19 repeat the suite with the stop string removed; they differ from each other in the number of nodes and in server settings (see each `provenance.tsv`).
 - **Exact match on MATH-500.** `math_verify` is the metric; the `exact_match` value in the harness files is not informative.
 
 ## What stays out

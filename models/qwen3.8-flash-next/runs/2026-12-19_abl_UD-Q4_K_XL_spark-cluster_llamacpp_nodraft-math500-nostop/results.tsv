@@ -1,0 +1,2 @@
+suite	N	metric	score	stderr	ci95_lo	ci95_hi	wall_s	wall_hms	avg_tok_per_item	notes
+math500	150	math_verify,none	0.9800	0.0115	0.9575	1.0000	6590	1:49:50	1304	think=on maxtok=8192 nc=4 rc=0; task stop string removed by the proxy; 6 replies reached the token budget
