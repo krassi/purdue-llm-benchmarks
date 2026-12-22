@@ -1,0 +1,17 @@
+field	value
+run_id	2026-11-04_abl_Q4_K_M_spark-cluster_llamacpp_nodraft
+model	qwen3-235b-a22b
+model_file	Qwen3-235B-A22B-abliterated.i1-Q4_K_M.gguf
+variant	abliterated (huihui), imatrix
+quant	Q4_K_M
+machine	two-Spark cluster (served from spark-2, harness on spark-1)
+engine	llama.cpp f7b384c
+mode	no drafting; ten suites plus needle probe
+validity	valid
+note	results.tsv ifeval row has N=0 (logger missed N; score recovered, see notes column). math500 exact_match is not informative; math_verify is the metric.
+source_host	spark-1
+source_path	/STORAGE/bench/conductor-eval/235b
+copied_utc	2026-12-19T15:12Z
+included	results.tsv, progress.log, suite_windows.tsv, SET_DONE, per-request timing logs (no text), per-suite aggregate result JSON, needle-probe summary
+omitted	per-item samples and replies, generated code, server and proxy logs, SUMMARY.md, smoke and gate runs
+scrubbed	0 internal addresses or keys replaced with <ip> or <key>

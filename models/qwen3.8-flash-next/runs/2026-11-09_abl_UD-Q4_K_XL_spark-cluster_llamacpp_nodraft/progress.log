@@ -1,0 +1,75 @@
+[06:10:20] START humaneval (evalplus humaneval maxtok=4096 nc=1 HARDENED)
+[smoke] iter=1 tok=131
+[smoke] iter=2 tok=512
+[smoke] iter=3 tok=227
+[smoke] iter=4 tok=512
+[smoke] iter=5 tok=133
+[smoke] iter=6 tok=512
+[smoke] iter=7 tok=191
+[smoke] iter=8 tok=512
+[smoke] iter=9 tok=129
+[smoke] iter=10 tok=512
+[smoke] iter=11 tok=274
+[smoke] iter=12 tok=512
+[smoke] iter=13 tok=104
+[smoke] iter=14 tok=512
+[smoke] iter=15 tok=210
+[smoke] iter=16 tok=512
+[smoke] iter=17 tok=127
+[smoke] iter=18 tok=512
+[smoke] iter=19 tok=175
+[smoke] iter=20 tok=512
+[smoke] iter=21 tok=164
+[smoke] iter=22 tok=512
+[smoke] iter=23 tok=209
+[smoke] iter=24 tok=512
+[smoke] iter=25 tok=95
+[smoke] iter=26 tok=512
+[smoke] iter=27 tok=173
+[smoke] iter=28 tok=512
+[smoke] iter=29 tok=126
+[smoke] iter=30 tok=512
+[smoke] iter=31 tok=213
+[smoke] iter=32 tok=512
+[smoke] iter=33 tok=152
+[smoke] iter=34 tok=512
+[smoke] iter=35 tok=179
+[smoke] iter=36 tok=512
+[smoke] iter=37 tok=102
+[smoke] iter=38 tok=512
+[smoke] iter=39 tok=180
+[smoke] iter=40 tok=512
+[smoke] iter=41 tok=126
+[smoke] iter=42 tok=512
+[smoke] iter=43 tok=205
+[smoke] iter=44 tok=512
+[smoke] iter=45 tok=124
+[smoke] iter=46 tok=512
+[smoke] iter=47 tok=176
+[smoke] iter=48 tok=512
+[smoke] iter=49 tok=154
+[smoke] iter=50 tok=512
+[smoke] iter=51 tok=202
+[smoke] iter=52 tok=512
+[smoke] iter=53 tok=131
+[smoke] iter=54 tok=512
+[11:46:33] START humaneval (evalplus humaneval maxtok=4096 nc=1 NEWBIN)
+[12:15:24] DONE  humaneval rc=0 pass@1(plus)=0.933 N=164 wall=1731s
+[12:15:24] START gsm8k500 (task=gsm8k limit=500 maxtok=1024 think=off nc=1 NEWBIN fm=auto)
+[13:34:03] DONE  gsm8k500 rc=0 score=0.972 N=500 metric=exact_match,flexible-extract wall=4719s
+[13:34:03] START mbpp (evalplus mbpp maxtok=4096 nc=1 NEWBIN)
+[14:41:39] DONE  mbpp rc=0 pass@1(plus)=0.799 N=378 wall=4056s
+[14:41:39] START ifeval (task=ifeval limit=none maxtok=2048 think=off nc=1 NEWBIN fm=prompt_level_strict_acc)
+[16:58:04] DONE  ifeval rc=0 score=0.8650646950092421 N=541 metric=prompt_level_strict_acc,none wall=8185s
+[16:58:04] START bbh40 (task=bbh_cot_zeroshot limit=40 maxtok=2048 think=off nc=1 NEWBIN fm=auto)
+[18:13:51] START bbh40 (task=bbh_cot_zeroshot limit=40 maxtok=2048 think=off nc=1 NEWBIN fm=auto)
+[18:58:01] START bbh40 (task=bbh_cot_zeroshot limit=40 maxtok=2048 think=off nc=4 NEWBIN fm=auto)
+[22:35:23] DONE  bbh40 rc=0 score=0.9203703703703704 N=1080 metric=exact_match,flexible-extract wall=13042s
+[22:35:23] START mmlu_pro1000 (task=mmlu_pro_s1000 limit=none maxtok=2048 think=off nc=4 NEWBIN fm=auto)
+[05:30:02] DONE  mmlu_pro1000 rc=0 score=0.784 N=1000 metric=exact_match,flexible-extract wall=24879s
+[05:30:02] START aime25 (task=aime25 limit=none maxtok=12288 think=on nc=4 NEWBIN fm=auto)
+[07:06:41] DONE  aime25 rc=0 score=0.5333333333333333 N=30 metric=exact_match,none wall=5799s
+[07:06:41] START gpqa_diamond (task=gpqa_diamond_mirror limit=none maxtok=8192 think=on nc=4 NEWBIN fm=auto)
+[14:37:50] DONE  gpqa_diamond rc=0 score=0.6767676767676768 N=198 metric=exact_match,flexible-extract wall=27069s
+[14:37:50] START math500 (task=minerva_math500 limit=none maxtok=8192 think=on nc=4 NEWBIN fm=math_verify)
+[15:11:06] DONE  math500 rc=0 score=0.5266666666666666 N=150 metric=math_verify,none wall=1996s

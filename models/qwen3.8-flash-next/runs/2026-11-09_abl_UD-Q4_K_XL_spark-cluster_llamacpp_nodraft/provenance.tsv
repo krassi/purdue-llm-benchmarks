@@ -1,0 +1,17 @@
+field	value
+run_id	2026-11-09_abl_UD-Q4_K_XL_spark-cluster_llamacpp_nodraft
+model	qwen3.8-flash-next
+model_file	Qwen3.8-Flash-Next-UD-Q4_K_XL-00001-of-00004.gguf (4 shards, folder Huihui-Qwen3.8-Flash-Next-abliterated-GGUF)
+variant	abliterated (huihui)
+quant	UD-Q4_K_XL
+machine	two-Spark cluster
+engine	llama.cpp build 11524 (86a283532)
+mode	no drafting; ten suites plus needle probe
+validity	valid
+note	math500 thinking-on (0.5267) is a harness artifact: the task stop string "Problem:" cut the reasoning text. math500_thinkoff row (0.9333) is a lenient re-score on 60 items; the harness math_verify value on those items is 0.917.
+source_host	spark-1
+source_path	/STORAGE/bench/conductor-eval/flashnext
+copied_utc	2026-12-19T15:12Z
+included	results.tsv, progress.log, suite_windows.tsv, SET_DONE, per-request timing logs (no text), per-suite aggregate result JSON, needle-probe summary
+omitted	per-item samples and replies, generated code, server and proxy logs, SUMMARY.md, smoke and gate runs
+scrubbed	0 internal addresses or keys replaced with <ip> or <key>
